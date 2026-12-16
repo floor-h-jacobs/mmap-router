@@ -1,0 +1,8 @@
+# local ignores - floor-h-jacobs
+*.db
+*.sqlite
+.vscode/
+coverage/
+.direnv/
+.DS_Store
+.env.local
